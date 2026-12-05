@@ -61,8 +61,6 @@ youssef = {
 
 ### find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](in/youssef-abdelazim-70a251296)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/youssef-abdelazim-70a251296)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youssefkenawy05@gmail.com)
-
-[github activity](https://github.com/kenakeny?tab=overview#js-contribution-activity)
 </div>
