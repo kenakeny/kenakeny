@@ -51,7 +51,7 @@ youssef = {
 
 ## what i'm working on lately
 
-- **robotics**: trying out robotics in a simulated hospital, experimenting between Astar, custom Astar & Dijkstra to plan routes, and live obstacle detection to replan when a route is blocked. Also comparing between normal local planner algos with RL trained models. built a three robot swarm that uses PSO to assign delieveries and reserving doorways if needed so that the robots can take turns.
+- **robotics**: trying out robotics in a simulated hospital, experimenting around with planning algos for route planning, and live obstacle detection to replan when a route is blocked. Also comparing between normal local planner algos with RL trained models. built a three robot swarm that uses PSO to assign deliveries and reserving doorways if needed so that the robots can take turns.
 - **IoT and time series**: working with sensor data, analyzing and forecasting time series, combining different kinds of data with multimodal fusion, and using explainable AI to understand model predictions
 - **neural nets and ML**: model training and evaluation, mostly on tabular data
 
@@ -61,6 +61,6 @@ youssef = {
 
 ### find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/youssef-abdelazim-70a251296)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-kenawy-70a251296/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youssefkenawy05@gmail.com)
 </div>
