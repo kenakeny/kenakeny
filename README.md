@@ -26,13 +26,13 @@ youssef = {
 - **[BEMO](https://github.com/kenakeny/Bemo-Hospital)**: three autonomous hospital delivery robots in ROS 2 and Gazebo. built custom A* and Dijkstra planners, compared classical controllers against PPO and Double DQN, and used PSO to distribute deliveries across the fleet.
 - **[Vice Vogue](https://github.com/kenakeny/Grand-Theft-Apparel)**: upload a clothing item and generate a product description using different multimodal fusion architectures. five ONNX models, visual explanations, and no PyTorch at inference time. [try it live](https://gtapparelcaption-416332134000.africa-south1.run.app/).
 - **[Outperforming](https://github.com/kenakeny/outperforming)**: predicts which ETFs will outperform similar funds over the next five trading days. trained on millions of labelled records with walk-forward evaluation, leakage tests, and cross-market transfer experiments, served through a web-based screener.
-- **[VisionAI](https://github.com/kenakeny/VisionAI)**: toss it up to eight animal photos and it'll classify them, draw boxes, or outline the animals. includes Grad-CAM explanations, ONNX inference, experiment tracking, and automated API regression tests.
-- **[Factions of the Elite](https://github.com/kenakeny/Factions-of-The-Elite-Bot)**: a Discord RPG with factions, gacha, party battles, and tournaments. served 170+ users and around 1k commands a day in production.
+- **[Factions of the Elite](https://github.com/kenakeny/Factions-of-The-Elite-Bot)**: a Discord RPG with factions, gacha, party battles, tournaments, and a grid-based exam mini-game. served 170+ users and around 1k commands a day in production, with CI-tested economy and game logic.
 
 ### more projects
 
 | Project | Description | Stack |
 | ------- | ----------- | ----- |
+| **[VisionAI](https://github.com/kenakeny/VisionAI)** | classify, detect, or segment up to eight animal photos at once, with Grad-CAM explanations, ONNX inference, MLflow tracking, and API regression tests | PyTorch, YOLO, FastAPI, Docker |
 | **[LearnGram](https://github.com/kenakeny/learngram)** | productive doom-scrolling: a feed of analogies, memes, and posts about tech concepts, generated with RAG from real docs | Next.js, FastAPI, pgvector |
 | **[Zero2Synced](https://github.com/kenakeny/zero2synced)** | tell an AI agent what data you want synced, approve its plan, and it'll set up the Fivetran pipeline for you | Google ADK, Fivetran MCP, FastAPI, React |
 | **[Cloud Resource Allocation](https://github.com/kenakeny/Cloud-allocation)** | run NSGA-II, ACO, and PSO on the same cloud and fog workload and compare their trade-offs between execution delay and energy consumption | Python, NumPy, FastAPI, Docker |
@@ -59,6 +59,8 @@ youssef = {
 ---
 
 <div align="center">
+
+<img src="metrics.plugin.commits.svg" alt="Commit activity" />
 
 ### find me
 

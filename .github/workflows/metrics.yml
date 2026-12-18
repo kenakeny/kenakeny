@@ -7,24 +7,12 @@ on:
 
 jobs:
   github-metrics:
-    name: Generate Metrics SVGs
+    name: Generate Commit Activity SVG
     runs-on: ubuntu-latest
     permissions:
       contents: write
 
     steps:
-
-      - name: Lines of code
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.lines.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: repositories
-          plugin_lines: yes
-          plugin_lines_history_limit: 1
-          plugin_lines_repositories_limit: 100
-          plugin_lines_sections: base, repositories
-
       - name: Commit activity
         uses: lowlighter/metrics@latest
         with:
@@ -35,15 +23,3 @@ jobs:
           plugin_calendar_limit: 1
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-
-      - name: General metrics overview
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.base.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: header, activity, community, repositories, metadata
-          plugin_lines: yes
-          plugin_lines_history_limit: 1
-          plugin_lines_repositories_limit: 100
-          plugin_lines_sections: base, repositories
-          plugin_calendar: yes
