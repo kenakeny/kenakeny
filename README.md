@@ -24,7 +24,7 @@ youssef = {
 ### featured
 
 - **[BEMO](https://github.com/kenakeny/Bemo-Hospital)**: three autonomous hospital delivery robots in ROS 2 and Gazebo. built custom A* and Dijkstra planners, compared classical controllers against PPO and Double DQN, and used PSO to distribute deliveries across the fleet.
-- **[Vice Vogue](https://github.com/kenakeny/Grand-Theft-Apparel)**: upload a clothing item and generate a product description using different multimodal fusion architectures. five ONNX models, visual explanations, and no PyTorch at inference time. [try it live](https://gtapparelcaption-416332134000.africa-south1.run.app/).
+- **[Vice Vogue](https://github.com/kenakeny/Grand-Theft-Apparel)**: upload a clothing item and generate a product description using different multimodal fusion architectures. five ONNX models, visual explanations, and no PyTorch at inference time. [try it live](https://voguecity.cloud.run).
 - **[Outperforming](https://github.com/kenakeny/outperforming)**: predicts which ETFs will outperform similar funds over the next five trading days. trained on millions of labelled records with walk-forward evaluation, leakage tests, and cross-market transfer experiments, served through a web-based screener.
 - **[Factions of the Elite](https://github.com/kenakeny/Factions-of-The-Elite-Bot)**: a Discord RPG with factions, gacha, party battles, tournaments, and a grid-based exam mini-game. served 170+ users and around 1k commands a day in production, with CI-tested economy and game logic.
 
