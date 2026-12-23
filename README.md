@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>hey, i'm youssef 👋</h1>
+<h1>yoo, i'm youssef 👋</h1>
 
 </div>
 
@@ -18,7 +18,11 @@ youssef = {
 ```
 
 ---
+## portfolio
 
+**[youssefabdelazim.com](https://youssefabdelazim.com)** · classic mode or playable pixel-art town 🎮
+
+---
 ## stuff i've built
 
 ### featured
