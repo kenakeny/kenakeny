@@ -20,7 +20,7 @@ youssef = {
 ---
 ## portfolio
 
-**[youssefabdelazim.com](https://youssefabdelazim.com)** · my portfolio 👨🏻‍💻
+[youssefabdelazim.com](https://youssefabdelazim.com)** · my portfolio 👨🏻‍💻
 ---
 ## stuff i've built
 
