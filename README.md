@@ -20,8 +20,7 @@ youssef = {
 ---
 ## portfolio
 
-**[youssefabdelazim.com](https://youssefabdelazim.com)** · classic mode or playable pixel-art town 🎮
-
+**[youssefabdelazim.com](https://youssefabdelazim.com)** · my portfolio 👨🏻‍💻
 ---
 ## stuff i've built
 
